@@ -102,11 +102,7 @@ The analysis is represented through the documented Power Pivot model, DAX measur
 
 The NovaEdge dashboard brings the model and measures together in one stakeholder-facing view. It includes KPI indicators for sales, profit, average discount, and units sold. Supporting visuals cover monthly profit, product volume, profit by discount band, and sales by country. Country, Month, and Product slicers allow the user to explore the results interactively.
 
-### Dashboard
-
-The main dashboard is shown below as a standalone view. It brings together the KPI indicators, monthly trends, product performance, discount profitability, country sales, and the Country, Month, and Product slicers.
-
-![NovaEdge retail sales performance dashboard](Images/01-dashboard-overview.png)
+The dashboard brings together the KPI indicators, monthly trends, product performance, discount profitability, country sales, and the Country, Month, and Product slicers.
 
 [Open the dashboard image on GitHub](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png)
 
