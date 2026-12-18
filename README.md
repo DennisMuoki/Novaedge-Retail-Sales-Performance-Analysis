@@ -8,22 +8,6 @@
 
 An end-to-end retail analytics case study using Microsoft Excel, Power Query, Power Pivot, and DAX to examine NovaEdge Retail’s 2024 sales performance across five countries.
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## Project overview
 
 NovaEdge Retail is a fictional retail business analyzed using 2024 transaction data. The project moves from data preparation to analytical modeling and an interactive sales performance dashboard.
