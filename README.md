@@ -8,7 +8,7 @@
 
 An end-to-end retail analytics case study using Microsoft Excel, Power Query, Power Pivot, and DAX to examine NovaEdge Retail’s 2024 sales performance across five countries.
 
-> **Scope:** This repository uses only the information and published results in the source documentation. It includes a documentation-focused Excel companion rather than the original transaction workbook or Power BI file.
+> **Scope:** This repository uses only the information and published results in the source documentation. It documents the analysis process and dashboard visuals rather than adding unpublished transaction records or results.
 
 ## Table of contents
 
@@ -114,25 +114,69 @@ The source documentation describes a Power Pivot model and DAX measures rather t
 - Sales by country
 - KPI indicators for sales, profit, average discount, and units sold
 
-The included Excel companion records these published views and values without presenting them as the original workbook.
+The analysis is represented through the documented Power Pivot model, DAX measures, and dashboard visuals.
 
 ## Dashboard
 
 The NovaEdge dashboard brings the model and measures together in one stakeholder-facing view. It includes KPI indicators for sales, profit, average discount, and units sold. Supporting visuals cover monthly profit, product volume, profit by discount band, and sales by country. Country, Month, and Product slicers allow the user to explore the results interactively.
 
-### Dashboard gallery
+### Dashboard
 
-The gallery below shows the dashboard and its supporting analytical views. Select any image to open the full-size file in the GitHub `Images` folder.
+The main dashboard is shown below as a standalone view. It brings together the KPI indicators, monthly trends, product performance, discount profitability, country sales, and the Country, Month, and Product slicers.
 
-| View | Preview | Open file |
-|---|---|---|
-| Dashboard overview | [![NovaEdge dashboard overview](Images/01-dashboard-overview.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png) | [Open overview](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png) |
-| Dashboard detail | [![NovaEdge dashboard detail](Images/02-dashboard-detail.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/02-dashboard-detail.png) | [Open detail](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/02-dashboard-detail.png) |
-| Monthly profit | [![Monthly profit analysis](Images/03-monthly-profit.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/03-monthly-profit.png) | [Open monthly view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/03-monthly-profit.png) |
-| Discount profitability | [![Discount profitability analysis](Images/04-discount-profitability.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/04-discount-profitability.png) | [Open discount view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/04-discount-profitability.png) |
-| Product volume | [![Product volume analysis](Images/05-product-volume.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/05-product-volume.png) | [Open product view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/05-product-volume.png) |
-| Country sales | [![Country sales analysis](Images/06-country-sales.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/06-country-sales.png) | [Open country view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/06-country-sales.png) |
-| Final dashboard | [![Final dashboard view](Images/07-dashboard-final.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/07-dashboard-final.png) | [Open final view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/07-dashboard-final.png) |
+![NovaEdge retail sales performance dashboard](Images/01-dashboard-overview.png)
+
+[Open the dashboard image on GitHub](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png)
+
+### Supporting charts
+
+#### Dashboard detail
+
+This view provides a closer look at the dashboard layout and its supporting visual analysis.
+
+![NovaEdge dashboard detail](Images/02-dashboard-detail.png)
+
+[Open the dashboard detail image](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/02-dashboard-detail.png)
+
+#### Monthly profit
+
+This chart supports the monthly profitability analysis. It shows why the fourth quarter received attention in the business recommendations.
+
+![Monthly profit analysis](Images/03-monthly-profit.png)
+
+[Open the monthly profit chart](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/03-monthly-profit.png)
+
+#### Profit by discount band
+
+This chart compares profit across the no-discount, 1–5%, 6–10%, and 10–15% discount bands.
+
+![Discount profitability analysis](Images/04-discount-profitability.png)
+
+[Open the discount profitability chart](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/04-discount-profitability.png)
+
+#### Product volume
+
+This chart compares units sold across the six documented products. Pencil Colours is the published volume leader.
+
+![Product volume analysis](Images/05-product-volume.png)
+
+[Open the product volume chart](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/05-product-volume.png)
+
+#### Sales by country
+
+This chart compares sales across Canada, France, Germany, Mexico, and the USA.
+
+![Country sales analysis](Images/06-country-sales.png)
+
+[Open the country sales chart](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/06-country-sales.png)
+
+#### Final dashboard view
+
+This image shows the completed dashboard presentation documented in the source article.
+
+![Final dashboard view](Images/07-dashboard-final.png)
+
+[Open the final dashboard image](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/07-dashboard-final.png)
 
 ## Key insights
 
@@ -185,7 +229,6 @@ The documented country view compares sales. It does not establish which country 
 ```text
 .
 ├── ATTRIBUTION.md
-├── NovaEdge_Retail_Sales_Performance_Analysis.xlsx
 ├── Images/
 │   ├── 01-dashboard-overview.png
 │   ├── 02-dashboard-detail.png
@@ -197,12 +240,9 @@ The documented country view compares sales. It does not establish which country 
 └── README.md
 ```
 
-The Excel companion is named for the NovaEdge project in the published repository version below; its sheets contain documented values and workflow notes only.
-
 ### Project links
 
 - [GitHub repository](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis)
-- [Excel project companion](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/NovaEdge_Retail_Sales_Performance_Analysis.xlsx)
 - [All dashboard screenshots](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/tree/main/Images)
 - [Attribution and image provenance](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/ATTRIBUTION.md)
 - [Source Medium article](https://medium.com/@infolinkmuoki/the-retail-profit-playbook-what-2024-sales-data-reveals-about-novaedge-1a47324e9805)

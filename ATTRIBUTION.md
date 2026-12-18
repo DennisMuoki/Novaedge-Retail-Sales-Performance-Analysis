@@ -15,7 +15,3 @@ The following images were recovered from the article’s published RSS content a
 | `Images/05-product-volume.png` | `https://cdn-images-1.medium.com/max/510/1*JC_IReGO871QbPAwDk5OsA.png` |
 | `Images/06-country-sales.png` | `https://cdn-images-1.medium.com/max/885/1*2d8YCMo1-yxKApZ_KRGgRw.png` |
 | `Images/07-dashboard-final.png` | `https://cdn-images-1.medium.com/max/885/1*2pyIBMrVMkVK8xntnAG_yw.png` |
-
-## Excel companion scope
-
-`NovaEdge_Retail_Sales_Performance_Analysis.xlsx` is a documentation companion based on the article’s published workflow, values, findings, and recommendations. The source article does not publish the original transaction workbook or complete row-level data. The companion therefore does not claim to be the original source workbook and does not add unpublished records or results.
