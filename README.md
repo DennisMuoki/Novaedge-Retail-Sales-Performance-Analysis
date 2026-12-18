@@ -118,27 +118,21 @@ The included Excel companion records these published views and values without pr
 
 ## Dashboard
 
-The interactive dashboard brought the model and measures together into one stakeholder-facing view. It included:
+The NovaEdge dashboard brings the model and measures together in one stakeholder-facing view. It includes KPI indicators for sales, profit, average discount, and units sold. Supporting visuals cover monthly profit, product volume, profit by discount band, and sales by country. Country, Month, and Product slicers allow the user to explore the results interactively.
 
-- KPI indicators for sales, profit, average discount, and units sold.
-- Charts for monthly trends, product performance, profit by discount band, and sales by country.
-- Slicers for Country, Month, and Product.
+### Dashboard gallery
 
-### Dashboard screenshots
+The gallery below shows the dashboard and its supporting analytical views. Select any image to open the full-size file in the GitHub `Images` folder.
 
-![NovaEdge dashboard overview](Images/01-dashboard-overview.png)
-
-![NovaEdge dashboard detail](Images/02-dashboard-detail.png)
-
-![Monthly profit analysis](Images/03-monthly-profit.png)
-
-![Discount profitability analysis](Images/04-discount-profitability.png)
-
-![Product volume analysis](Images/05-product-volume.png)
-
-![Country sales analysis](Images/06-country-sales.png)
-
-![Final dashboard view](Images/07-dashboard-final.png)
+| View | Preview | Open file |
+|---|---|---|
+| Dashboard overview | [![NovaEdge dashboard overview](Images/01-dashboard-overview.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png) | [Open overview](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/01-dashboard-overview.png) |
+| Dashboard detail | [![NovaEdge dashboard detail](Images/02-dashboard-detail.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/02-dashboard-detail.png) | [Open detail](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/02-dashboard-detail.png) |
+| Monthly profit | [![Monthly profit analysis](Images/03-monthly-profit.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/03-monthly-profit.png) | [Open monthly view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/03-monthly-profit.png) |
+| Discount profitability | [![Discount profitability analysis](Images/04-discount-profitability.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/04-discount-profitability.png) | [Open discount view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/04-discount-profitability.png) |
+| Product volume | [![Product volume analysis](Images/05-product-volume.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/05-product-volume.png) | [Open product view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/05-product-volume.png) |
+| Country sales | [![Country sales analysis](Images/06-country-sales.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/06-country-sales.png) | [Open country view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/06-country-sales.png) |
+| Final dashboard | [![Final dashboard view](Images/07-dashboard-final.png)](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/07-dashboard-final.png) | [Open final view](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/Images/07-dashboard-final.png) |
 
 ## Key insights
 
@@ -204,6 +198,14 @@ The documented country view compares sales. It does not establish which country 
 ```
 
 The Excel companion is named for the NovaEdge project in the published repository version below; its sheets contain documented values and workflow notes only.
+
+### Project links
+
+- [GitHub repository](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis)
+- [Excel project companion](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/NovaEdge_Retail_Sales_Performance_Analysis.xlsx)
+- [All dashboard screenshots](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/tree/main/Images)
+- [Attribution and image provenance](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/ATTRIBUTION.md)
+- [Source Medium article](https://medium.com/@infolinkmuoki/the-retail-profit-playbook-what-2024-sales-data-reveals-about-novaedge-1a47324e9805)
 
 ## Conclusion
 
